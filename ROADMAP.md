@@ -1,12 +1,16 @@
 # Roadmap
 
-## M1 仓库骨架
-- [x] README、目录结构、MIT LICENSE
+## M1 — Repository skeleton ✅
+- [x] README, structure, MIT license
 
-## M2 整理第一批素材
-- [ ] anthropics/skills 学习笔记
-- [ ] 用 Agent 管理 GitHub 的调研摘要
+## M2 — Organize first materials ✅
+- [x] Turn the anthropics/skills learning guide into a note (`notes/anthropics-skills.md`)
+- [x] Turn the GitHub agent-skill research into a summary (`notes/github-agent-skills.md`)
 
-## M3 第一个小实验
-- [ ] 选一个最小 skill 写 SKILL.md 草稿
-- [ ] 记录触发条件和一次试运行结果
+## M3 — First small experiment ✅
+- [x] Choose a minimal skill and draft its SKILL.md — `github-idea-scout`
+- [x] Record trigger conditions and one trial run (2026-12-14)
+- Note: the maintained version now lives in [Faye-Agent-skills](https://github.com/wwwangfaye-commits/Faye-Agent-skills/tree/main/skills/discovery/github-idea-scout) as v0.2 dual-track (banking track + general track). First dual-track briefing: 2026-12-21. This lab keeps learning notes and experiments only.
+
+## M4 — Next (to decide)
+- [ ] Fine-tune github-idea-scout from the first dual-track briefing feedback, or choose a second skill direction
